@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Oyinkon 👋
 
-<!--
-**Oyinkon/Oyinkon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | SQL | MySQL | Power BI
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about turning raw data into meaningful insights that support informed decision-making. I enjoy exploring datasets, identifying trends, cleaning data, and creating interactive dashboards that communicate valuable business insights.
+
+### 🛠️ Technical Skills
+
+- **Spreadsheet Analysis:** Microsoft Excel
+- **Database Management:** MySQL
+- **Query Language:** SQL
+- **Data Visualization:** Microsoft Power BI
+- **Data Analysis:** Data Cleaning, Exploratory Data Analysis (EDA)
+- **Version Control:** GitHub
+### 📊 Featured Projects
+
+**1. AI Usage & Impact Analysis: Students vs. Professionals**
+
+An end-to-end data analytics project exploring generative AI adoption among students and working professionals.
+
+- Data cleaning and analysis using MySQL.
+- Exploratory Data Analysis using SQL.
+- Interactive dashboard development using Power BI.
+
+[View Project Repository](https://github.com/Oyinkon/Ai_Usage_and_Impact)
+
+### 🎯 Areas of Interest
+
+- Data Analytics
+- Business Intelligence
+- Data Visualization
+- Data-Driven Decision Making
+
+### 🌱 Currently Learning
+
+Continuously developing my analytical, technical, and problem-solving skills through practical data projects.
+
+### 🤝 Let's Connect
+
+I'm open to learning opportunities, collaboration, and connecting with professionals in the data analytics community.
+
