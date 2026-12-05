@@ -24,7 +24,17 @@ An end-to-end data analytics project exploring generative AI adoption among stud
 - Exploratory Data Analysis using SQL.
 - Interactive dashboard development using Power BI.
 
-[View Project Repository](https://github.com/Oyinkon/Ai_Usage_and_Impact)
+[Ai_Usage_and_Impact](https://github.com/Oyinkon/Ai_Usage_and_Impact)
+
+**2. Sales Analysis**
+
+An end-to-end retail sales performance analysis using 
+-- MySQL for data cleaning & exploratory analytics and 
+-- Power BI for interactive KPI visualization—uncovering revenue trends, AOV contraction, customer concentration, and fulfillment lead times.
+
+[Sales Analysis Project](https://github.com/Oyinkon/Sales Analysis Project)
+
+
 
 ### 🎯 Areas of Interest
 
