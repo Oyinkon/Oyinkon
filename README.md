@@ -32,7 +32,7 @@ An end-to-end retail sales performance analysis using
 -- MySQL for data cleaning & exploratory analytics and 
 -- Power BI for interactive KPI visualization—uncovering revenue trends, AOV contraction, customer concentration, and fulfillment lead times.
 
-[Sales Analysis Project](https://github.com/Oyinkon/Sales Analysis Project)
+[Sales_Analysis_Project](https://github.com/Oyinkon/-Sales-Analysis-Project)
 
 
 
